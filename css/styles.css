@@ -225,27 +225,6 @@ header {
     transition: var(--transition);
 }
 
-/* Image Placeholder Component */
-.img-placeholder {
-    background-color: var(--bg-card);
-    border: 2px dashed var(--border-color);
-    color: var(--text-muted);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 24px;
-    min-height: 280px;
-    border-radius: 6px;
-    font-size: 0.9rem;
-}
-
-.img-placeholder span {
-    font-weight: 600;
-    color: var(--text-primary);
-    margin-bottom: 4px;
-}
 
 /* Hero Section */
 .hero {
@@ -353,14 +332,6 @@ main {
 }
 
 /* Timetable Table Styles */
-.timetable-wrapper {
-    overflow-x: auto;
-    margin-bottom: 32px;
-    border: 1px solid var(--border-color);
-    border-radius: 8px;
-    background-color: var(--bg-secondary);
-}
-
 .timetable {
     width: 100%;
     border-collapse: collapse;
@@ -407,11 +378,6 @@ main {
 .badge-open {
     background-color: #7f1d1d;
     color: #fca5a5;
-}
-
-.badge-beginner {
-    background-color: #065f46;
-    color: #6ee7b7;
 }
 
 /* Footer */

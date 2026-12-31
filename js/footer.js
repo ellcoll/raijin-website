@@ -1,3 +1,7 @@
+// Change these two lines if Facebook changes the link again
+const RAIJIN_FB_URL = 'https://www.facebook.com/people/Raijin-BJJ-Hanoi/61571395554069/';
+const RAIJIN_MESSENGER_URL = 'https://m.me/61571395554069';
+
 /* ==========================================================================
    Raijin BJJ Hanoi - Shared Footer Component (EN / VI)
    ========================================================================== */
@@ -28,8 +32,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 </div>
                 <div class="footer-col">
                     <h4>Kết nối</h4>
-                    <p><strong>Facebook:</strong> <a href="https://www.facebook.com/p/Raijin-BJJ-Hanoi-61571395554069/" target="_blank" rel="noopener" style="text-decoration: underline;">Raijin BJJ Hanoi</a></p>
-                    <p><strong>Messenger:</strong> <a href="https://m.me/61571395554069" target="_blank" rel="noopener" style="text-decoration: underline;">Nhắn tin qua Messenger</a></p>
+                    <p><strong>Facebook:</strong> <a href="${RAIJIN_FB_URL}" target="_blank" rel="noopener" style="text-decoration: underline;">Raijin BJJ Hanoi</a></p>
+                    <p><strong>Messenger:</strong> <a href="${RAIJIN_MESSENGER_URL}" target="_blank" rel="noopener" style="text-decoration: underline;">Nhắn tin qua Messenger</a></p>
                     <p><strong>Địa chỉ:</strong> <a href="https://www.google.com/maps/search/?api=1&query=Raijin+BJJ+Hanoi+88A+Ngo+374+Au+Co+Ha+Noi" target="_blank" rel="noopener" style="text-decoration: underline;">88A Ngõ 374 Âu Cơ, Tây Hồ</a></p>
                     <p><strong>Điện thoại:</strong> <a href="tel:+84393781127">0393 781 127</a></p>
                     <a href="https://bjjgym.com/gym/Raijin-BJJ-Hanoi-Hanoi-83a0225157279e1d" target="_blank" rel="noopener">
@@ -40,7 +44,9 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 Raijin BJJ Hanoi. Bảo lưu mọi quyền.</p>
+                <p><a href="privacy.html">Chính sách bảo mật</a> | <a href="terms.html">Điều khoản sử dụng</a></p>
             </div>
+
         </div>
     </footer>
     ` : `
@@ -63,8 +69,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 </div>
                 <div class="footer-col">
                     <h4>Connect</h4>
-                    <p><strong>Facebook:</strong> <a href="https://www.facebook.com/p/Raijin-BJJ-Hanoi-61571395554069/" target="_blank" rel="noopener" style="text-decoration: underline;">Raijin BJJ Hanoi</a></p>
-                    <p><strong>Messenger:</strong> <a href="https://m.me/61571395554069" target="_blank" rel="noopener" style="text-decoration: underline;">Chat on Messenger</a></p>
+                    <p><strong>Facebook:</strong> <a href="${RAIJIN_FB_URL}" target="_blank" rel="noopener" style="text-decoration: underline;">Raijin BJJ Hanoi</a></p>
+                    <p><strong>Messenger:</strong> <a href="${RAIJIN_MESSENGER_URL}" target="_blank" rel="noopener" style="text-decoration: underline;">Chat on Messenger</a></p>
                     <p><strong>Address:</strong> <a href="https://www.google.com/maps/search/?api=1&query=Raijin+BJJ+Hanoi+88A+Ngo+374+Au+Co+Ha+Noi" target="_blank" rel="noopener" style="text-decoration: underline;">88A Ngõ 374 Âu Cơ</a></p>
                     <p><strong>Phone:</strong> <a href="tel:+84393781127">0393 781 127</a></p>
                     <a href="https://bjjgym.com/gym/Raijin-BJJ-Hanoi-Hanoi-83a0225157279e1d" target="_blank" rel="noopener">
@@ -75,8 +81,16 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 Raijin BJJ Hanoi. All rights reserved.</p>
+                <p><a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Use</a></p>
             </div>
+
         </div>
-    </footer>
-    `;
+    </footer>    `;
+    document.querySelectorAll('a[data-fb]').forEach(link => {
+        link.href = RAIJIN_FB_URL;
+    });
+    document.querySelectorAll('a[data-messenger]').forEach(link => {
+        link.href = RAIJIN_MESSENGER_URL;
+    });
+
 });

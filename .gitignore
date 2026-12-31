@@ -1,2 +1,10 @@
+# Local-only backups & OS clutter
 assets/images/unused-images/
 .DS_Store
+rules.clinerules
+readme.md
+
+# Drafts held back until ready
+articles.html
+vi/articles.html
+js/articles.js

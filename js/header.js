@@ -24,12 +24,14 @@ document.addEventListener('DOMContentLoaded', () => {
         { href: 'beginners.html', label: 'Người mới tập' },
         { href: 'timetable.html', label: 'Lịch tập' },
         { href: 'visiting-hanoi.html', label: 'Khách tập lẻ' },
+        // { href: 'articles.html', label: 'Bài viết' },
         { href: 'contact.html', label: 'Liên hệ' }
     ] : [
         { href: 'index.html', label: 'Home' },
         { href: 'beginners.html', label: 'New to BJJ?' },
         { href: 'timetable.html', label: 'Timetable' },
         { href: 'visiting-hanoi.html', label: 'Visiting Hanoi' },
+        // { href: 'articles.html', label: 'Articles' },
         { href: 'contact.html', label: 'Contact' }
     ];
 
