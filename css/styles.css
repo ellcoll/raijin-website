@@ -62,7 +62,7 @@ ul {
 
 .skip-link {
     position: absolute;
-    top: -40px;
+    top: -100px;
     left: 0;
     background: var(--accent);
     color: var(--text-primary);
@@ -131,12 +131,18 @@ ul {
 }
 
 /* Header & Navigation */
+/* Reserve space for JS-injected header & footer to prevent layout shift */
+#site-header {
+    min-height: 81px;
+}
+
+#site-footer {
+    min-height: 300px;
+}
+
 header {
     background-color: var(--bg-secondary);
     border-bottom: 1px solid var(--border-color);
-    position: sticky;
-    top: 0;
-    z-index: 1000;
 }
 
 .header-inner {

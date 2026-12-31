@@ -52,9 +52,9 @@ document.addEventListener('DOMContentLoaded', () => {
     <header>
       <div class="container header-inner">
         <a href="index.html" class="logo">
-          <img src="${base}assets/images/raijin-logo.png" alt="Raijin BJJ Hanoi Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <img src="${base}assets/images/raijin-logo.webp" alt="Raijin BJJ Hanoi Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" width="150" height="150" />
           <div class="logo-placeholder" aria-hidden="true" style="display:none;">R</div>
-          <img src="${base}assets/images/raijin-header.png" alt="Raijin BJJ Hanoi" class="header-logo-text" style="height: 40px; width: auto; object-fit: contain;" />
+          <img src="${base}assets/images/raijin-header.webp" alt="Raijin BJJ Hanoi" class="header-logo-text" style="height: 40px; width: auto; object-fit: contain;" width="362" height="80" />
         </a>
         <button class="mobile-menu-toggle" aria-label="${menuAria}" aria-expanded="false">
           <span></span>
