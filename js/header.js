@@ -4,7 +4,9 @@
 
 document.addEventListener('DOMContentLoaded', () => {
     const isVi = window.location.pathname.includes('/vi/');
-    const base = isVi ? '../' : '';
+    const inArticles = window.location.pathname.includes('/articles/');
+    const base = (isVi ? '../' : '') + (inArticles ? '../' : '');
+    const langBase = inArticles ? '../' : '';
 
     if (!document.querySelector("link[rel='icon']")) {
         const faviconLink = document.createElement('link');
@@ -24,26 +26,39 @@ document.addEventListener('DOMContentLoaded', () => {
         { href: 'beginners.html', label: 'Người mới tập' },
         { href: 'timetable.html', label: 'Lịch tập' },
         { href: 'visiting-hanoi.html', label: 'Khách tập lẻ' },
-        // { href: 'articles.html', label: 'Bài viết' },
+        { href: 'articles.html', label: 'Bài viết' },
         { href: 'contact.html', label: 'Liên hệ' }
     ] : [
         { href: 'index.html', label: 'Home' },
         { href: 'beginners.html', label: 'New to BJJ?' },
         { href: 'timetable.html', label: 'Timetable' },
         { href: 'visiting-hanoi.html', label: 'Visiting Hanoi' },
-        // { href: 'articles.html', label: 'Articles' },
+        { href: 'articles.html', label: 'Articles' },
         { href: 'contact.html', label: 'Contact' }
     ];
 
     const navLinksHTML = navItems.map(item => {
-        const isActive = item.href === currentPage;
+        const isActive = inArticles ? item.href === 'articles.html' : item.href === currentPage;
         const activeClass = isActive ? 'nav-link active' : 'nav-link';
         const ariaCurrent = isActive ? ' aria-current="page"' : '';
-        return `<li><a href="${item.href}" class="${activeClass}"${ariaCurrent}>${item.label}</a></li>`;
+        const linkHref = item.href === 'index.html' ? (langBase || './') : `${langBase}${item.href}`;
+        return `<li><a href="${linkHref}" class="${activeClass}"${ariaCurrent}>${item.label}</a></li>`;
     }).join('');
 
-    const enHref = isVi ? `../${currentPage}` : currentPage;
-    const viHref = isVi ? currentPage : `vi/${currentPage}`;
+    function getAltHref(lang, fallback) {
+        const tag = document.querySelector(`link[rel="alternate"][hreflang="${lang}"]`);
+        if (!tag || !tag.getAttribute('href')) return fallback;
+        let path = new URL(tag.getAttribute('href'), 'https://raijinbjj.com').pathname;
+        return (base + path.slice(1)) || './';
+    }
+
+    const selfHref = currentPage === 'index.html' ? './' : currentPage;
+    const enHref = isVi
+        ? getAltHref('en', `${base}${inArticles ? 'articles.html' : selfHref}`)
+        : selfHref;
+    const viHref = isVi
+        ? selfHref
+        : getAltHref('vi', `${base}vi/${inArticles ? 'articles.html' : selfHref}`);
     const currentCode = isVi ? 'VI' : 'EN';
     const toggleAria = isVi ? 'Chuyển ngôn ngữ' : 'Select language';
     const menuAria = isVi ? 'Mở menu điều hướng' : 'Toggle navigation menu';
@@ -51,7 +66,7 @@ document.addEventListener('DOMContentLoaded', () => {
     headerContainer.innerHTML = `
     <header>
       <div class="container header-inner">
-        <a href="index.html" class="logo">
+        <a href="${langBase || './'}" class="logo">
           <img src="${base}assets/images/raijin-logo.webp" alt="Raijin BJJ Hanoi Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" width="150" height="150" />
           <div class="logo-placeholder" aria-hidden="true" style="display:none;">R</div>
           <img src="${base}assets/images/raijin-header.webp" alt="Raijin BJJ Hanoi" class="header-logo-text" style="height: 40px; width: auto; object-fit: contain;" width="362" height="80" />

@@ -15,7 +15,8 @@
     <title>Raijin BJJ Hanoi | Brazilian Jiu-Jitsu in Hanoi, Vietnam</title>
     <meta name="description"
         content="Welcome to Raijin BJJ Hanoi. Authentic Brazilian Jiu-Jitsu training for beginners, experienced practitioners, and international visitors in Hanoi, Vietnam.">
-    <link rel="icon" type="image/png" href="assets/images/raijin-favourite-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/images/raijin-favourite-icon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="canonical" href="https://raijinbjj.com/">
     
@@ -27,6 +28,7 @@
         content="Authentic Brazilian Jiu-Jitsu training for beginners, experienced practitioners, and international visitors in Tây Hồ, Hanoi.">
     <meta property="og:url" content="https://raijinbjj.com/">
     <meta property="og:image" content="https://raijinbjj.com/assets/images/raijin-community.webp">
+    <meta name="twitter:card" content="summary_large_image">
     
     <!-- Local Business & Entity Schema -->
     <script type="application/ld+json">
@@ -52,6 +54,44 @@
         "latitude": 21.077585487361652,
         "longitude": 105.82359527116418
       },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "11:30",
+          "closes": "13:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "19:00",
+          "closes": "20:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "12:00",
+          "closes": "13:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "11:00",
+          "closes": "12:30"
+        }
+      ],
       "sameAs": [
         "https://www.facebook.com/people/Raijin-BJJ-Hanoi/61571395554069/",
         "https://bjjgym.com/gym/Raijin-BJJ-Hanoi-Hanoi-83a0225157279e1d"
@@ -86,7 +126,7 @@
                     </div>
                 </div>
                 <div>
-                    <img src="assets/images/raijin-hero.webp" alt="Raijin BJJ Hanoi Hero" class="responsive-img"
+                    <img src="assets/images/raijin-hero.webp" alt="Students training Brazilian Jiu-Jitsu on the mats at Raijin BJJ Hanoi" class="responsive-img"
                         style="width: 100%; aspect-ratio: 3 / 2; border-radius: 8px; object-fit: cover;" width="1200" height="800" />
                 </div>
             </div>
@@ -177,14 +217,13 @@
             </div>
         </section>
 
-        <!-- Reviews / Social Proof Placeholder -->
         <section class="section" style="background-color: var(--bg-secondary);">
             <div class="container">
                 <h2 class="section-title">Practitioner Feedback</h2>
                 <p class="section-subtitle">What visitors and members say about training in Hanoi.</p>
                 <div class="grid-2">
                     <div class="card">
-                        <h3 style="color: #ffc107; letter-spacing: 2px;">★★★★★</h3>
+                        <div style="font-size: 1.25rem; font-weight: 700; margin-bottom: 12px; color: #ffc107; letter-spacing: 2px;" role="img" aria-label="5 out of 5 stars">★★★★★</div>
                         <p>"I visited Hanoi for a few days and decided to enroll in a few classes during my stay. The
                             warm and welcoming atmosphere,
                             coupled with the exceptional guidance of the coaches, made the experience truly remarkable.
@@ -195,7 +234,7 @@
                         <span style="font-size: 0.85rem; color: var(--text-muted);">Diana — Visitor</span>
                     </div>
                     <div class="card">
-                        <h3 style="color: #ffc107; letter-spacing: 2px;">★★★★★</h3>
+                        <div style="font-size: 1.25rem; font-weight: 700; margin-bottom: 12px; color: #ffc107; letter-spacing: 2px;" role="img" aria-label="5 out of 5 stars">★★★★★</div>
                         <p>"A gym that's great for English speakers, Vietnamese, and everywhere in between. Classes have
                             a warm, welcoming
                             environment filled with good structure. There are late morning/early afternoon offerings

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Google Analytics Tag -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FNG4HL3HT6"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-FNG4HL3HT6');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | Raijin BJJ Hanoi</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/raijin-favourite-icon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+    <link rel="stylesheet" href="/css/styles.css">
+    <style>
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-sans);
+            margin: 0;
+        }
+        .err-header {
+            background-color: var(--bg-secondary);
+            border-bottom: 1px solid var(--border-color);
+            padding: 16px 0;
+        }
+        .err-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--text-primary);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.15rem;
+        }
+        .err-brand img {
+            border-radius: 6px;
+        }
+        .err-main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            padding: 64px 0;
+        }
+        .err-card {
+            max-width: 680px;
+            margin: 0 auto;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 40px 32px;
+            text-align: center;
+        }
+        .err-code {
+            display: inline-block;
+            color: var(--accent);
+            font-weight: 800;
+            font-size: 0.95rem;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+        .err-card h1 {
+            font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+            margin: 0 0 12px;
+            line-height: 1.2;
+        }
+        .err-card p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            line-height: 1.6;
+            margin: 0 0 12px;
+        }
+        .err-vi {
+            border-top: 1px solid var(--border-color);
+            margin-top: 20px;
+            padding-top: 20px;
+        }
+        .err-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 28px;
+        }
+        .err-btn-secondary {
+            background-color: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+            text-decoration: none;
+        }
+        .err-btn-secondary:hover {
+            border-color: var(--text-primary);
+        }
+        .err-footer {
+            background-color: var(--bg-secondary);
+            border-top: 1px solid var(--border-color);
+            padding: 20px 0;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="err-header">
+        <div class="container">
+            <a href="/" class="err-brand">
+                <img src="/assets/images/raijin-favourite-icon.png" alt="Raijin BJJ Hanoi" width="40" height="40">
+                <span>Raijin BJJ Hanoi</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="err-main">
+        <div class="container">
+            <div class="err-card">
+                <div class="err-code">ERROR 404</div>
+                <h1>Page Not Found</h1>
+                <p>Sorry, the page you are looking for does not exist or may have been moved. Use one of the links below to get back on the mat.</p>
+
+                <div class="err-vi" lang="vi">
+                    <p><strong style="color: var(--text-primary);">Không tìm thấy trang</strong><br>
+                        Xin lỗi, đường dẫn bạn truy cập không tồn tại hoặc đã được thay đổi. Vui lòng chọn một trong các liên kết bên dưới.</p>
+                </div>
+
+                <div class="err-actions">
+                    <a href="/" class="btn btn-primary" style="text-decoration: none;">Home</a>
+                    <a href="/timetable.html" class="btn err-btn-secondary">Timetable</a>
+                    <a href="/articles.html" class="btn err-btn-secondary">Articles</a>
+                    <a href="/vi/" class="btn err-btn-secondary">Trang chủ (VI)</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="err-footer">
+        <div class="container">
+            <p style="margin: 0;">&copy; 2027 Raijin BJJ Hanoi</p>
+        </div>
+    </footer>
+</body>
+
+</html>
